@@ -10,7 +10,7 @@ Java console application to manage student academic records and generate perform
 ## How to Compile and Run
 
 ```powershell
-cd Assessments/Assessment1/Question1
+cd asssessment2/Question1
 javac -d out Student.java StudentAnalyticsApp.java
 java -cp out StudentAnalyticsApp
 ```
